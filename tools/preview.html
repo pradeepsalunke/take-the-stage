@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Preview image source</title>
+<!-- Dev only. Screenshot at 1200x630 to make public/preview.png -->
+<style>body{margin:0;background:#f8f8f8;overflow:hidden}canvas{position:absolute;width:1200px;height:630px}.f{position:absolute;inset:0;width:760px;height:630px;background:linear-gradient(90deg,#f8f8f8 62%,rgb(248 248 248/.95) 68%,rgb(248 248 248/.8) 75%,rgb(248 248 248/.5) 83%,rgb(248 248 248/.18) 92%,rgb(248 248 248/0))}
+.t{position:absolute;left:72px;top:168px;color:#161616;font:300 104px/.98 'Alumni Sans Variable'}.s{position:absolute;left:74px;top:404px;width:400px;font:400 27px/1.45 'Albert Sans Variable';color:#161616}</style>
+<canvas id="house"></canvas><div class="f"></div><div class="t">6,000 people.<br>One open mic.</div><div class="s">InteractUp, India’s free community for public speaking and leadership.</div>
+<script type="module">
+import '@fontsource-variable/alumni-sans'; import '@fontsource-variable/albert-sans'
+import { createHouse } from '/src/house.js'
+const h = createHouse(document.querySelector('#house')); h.arrive = 1; h.tick(4)
+let i = 0; h.onFrame = () => {}; const lv = () => { h.level = .75 + .25 * Math.sin(i * .3) }
+for (; i < 34; i++) { lv(); h.tick(1 / 60) }; h.level = 0; h.tick(.25); requestAnimationFrame = () => 0
+</script>
