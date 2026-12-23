@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Practice arena | InteractUp</title>
+<meta name="description" content="Speak to a crowd that reacts to you, then see your pace, pauses and filler words.">
+<meta name="theme-color" content="#f8f8f8">
+<link rel="canonical" href="%SITE%arena.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InteractUp concept">
+<meta property="og:title" content="Practice arena | InteractUp">
+<meta property="og:description" content="Speak to a crowd that reacts to you, then see your pace, pauses and filler words.">
+<meta property="og:url" content="%SITE%arena.html">
+<meta property="og:image" content="%SITE%preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A white scale model of a theatre with 6,000 small figures facing one microphone">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top" class="top"></header>
+<main id="main" class="arena">
+  <canvas id="house" aria-hidden="true"></canvas>
+  <section id="setup" class="wrap setup"><div class="card">
+    <h1>Practice arena</h1>
+    <form id="form">
+      <fieldset class="field"><legend>Format</legend><div class="seg">
+        <label><input type="radio" name="mode" value="impromptu" checked><span>Impromptu</span></label>
+        <label><input type="radio" name="mode" value="turncoat"><span>Turncoat</span></label>
+        <label><input type="radio" name="mode" value="pitch"><span>Pitch</span></label></div>
+        <p class="hint" id="hint"></p></fieldset>
+      <div class="field"><label for="topic">Topic</label><div class="row"><input id="topic" maxlength="90" autocomplete="off" required><button type="button" class="btn quiet" id="shuffle">Another</button></div></div>
+      <div class="two">
+        <label class="field"><span>Time</span><select id="secs"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option></select></label>
+        <label class="field"><span>Speaking in</span><select id="lang"><option value="en-IN">English</option><option value="hi-IN">Hindi</option><option value="">No transcript</option></select></label>
+      </div>
+      <div class="acts"><button class="btn" type="submit">Walk on stage</button><button class="btn quiet" type="button" id="sample">Watch a sample</button></div>
+      <p class="fine" id="priv"></p>
+    </form>
+    <div id="log"></div>
+  </div></section>
+  <section id="live" class="live" hidden>
+    <div class="live-top"><p id="side" class="side"></p><p id="ltopic" class="ltopic"></p><p class="clock" id="clock" role="timer"></p></div>
+    <div class="live-low"><p id="whisper" class="whisper" role="status"></p><p id="cap" class="cap"></p><button class="btn" id="stop">Finish now</button></div>
+  </section>
+  <section id="result" class="wrap setup wide" hidden tabindex="-1"></section>
+</main>
+<script type="module" src="/src/arena.js"></script>
+</body>
+</html>

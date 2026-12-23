@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>InteractUp: 6,000 people, one open mic</title>
+<meta name="description" content="India’s free public speaking and leadership community. Say hello to the crowd and find your place in it.">
+<meta name="theme-color" content="#f8f8f8">
+<link rel="canonical" href="%SITE%">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InteractUp concept">
+<meta property="og:title" content="InteractUp: 6,000 people, one open mic">
+<meta property="og:description" content="India’s free public speaking and leadership community. Say hello to the crowd and find your place in it.">
+<meta property="og:url" content="%SITE%">
+<meta property="og:image" content="%SITE%preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A white scale model of a theatre with 6,000 small figures facing one microphone">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top" class="top"></header>
+<main id="main">
+<section class="hero" aria-label="The stage">
+  <canvas id="house" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div id="act" class="act" aria-live="polite">
+      <h1>6,000 people.<br>One open mic.</h1>
+      <p>InteractUp is India’s free community for public speaking and leadership. Say hello and watch the room fill.</p>
+      <div class="acts"><button class="btn" data-do="hello">Say hello</button><button class="btn quiet" data-do="fill">Fill it without a mic</button></div>
+      <p class="fine">Your voice only moves the model. Nothing is recorded.</p>
+    </div>
+    <div class="pick"><p id="picklabel">See it from your side</p><div class="seg" id="roles" role="group" aria-labelledby="picklabel"></div></div>
+  </div>
+  <p class="count" id="count" aria-hidden="true"></p>
+</section>
+
+<section class="wrap path" id="path" aria-live="polite"></section>
+
+<section class="dark" id="shows"><div class="wrap cols">
+  <div><h2>Open for entries</h2><p class="lede">National competitions run by InteractUp. You enter each one on Unstop.</p></div>
+  <div id="events" class="events"></div>
+</div></section>
+
+<section class="wrap circles" id="circles">
+  <h2>Find your circle</h2>
+  <form class="libs" id="libs">
+    I’m a <select name="who" aria-label="Who you are"><option value="student">student</option><option value="pro">working professional</option><option value="founder">founder</option></select>
+    who wants to <select name="want" aria-label="What you want"><option value="speak">get over stage fear</option><option value="career">get ahead at work</option><option value="build">build something</option><option value="friends">find real friends</option></select>
+    and can give <select name="time" aria-label="Time you have"><option value="light">an hour now and then</option><option value="weekly">a slot every week</option><option value="deep">serious time</option></select>
+  </form>
+  <div id="match" class="match" role="status"></div>
+  <details class="all"><summary>See all thirteen circles</summary><ul id="list" class="list"></ul></details>
+</section>
+
+<section class="wrap cols report">
+  <div><h2>Practise before anyone is watching</h2><p>Pick a topic and speak for a minute. The crowd leans in while you talk and drifts when you stop. Afterwards you get your pace, your pauses and one thing to change.</p><div class="acts"><a class="btn" href="./arena.html">Open the practice arena</a></div></div>
+  <figure class="card" id="demo"></figure>
+</section>
+
+<section class="wrap cols voices">
+  <blockquote><p>“You don’t have to be great to start, but you have to start to be great.”</p><footer>The line that opens interactup.in</footer></blockquote>
+  <div><h2 class="h3">Leaders who have spoken here</h2><ul class="talks" id="talks"></ul></div>
+</section>
+
+<section class="wrap cols faq"><h2>Good to know</h2><div id="faq"></div></section>
+</main>
+<footer id="foot" class="dark foot"></footer>
+<script type="module" src="/src/home.js"></script>
+</body>
+</html>
